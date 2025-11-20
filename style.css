@@ -99,6 +99,7 @@ header .fa-bars {
 
   header {
       padding: 2rem;
+     
   }
 }
 
@@ -109,6 +110,7 @@ header .fa-bars {
 
   header .navbar {
       position: absolute;
+      display: none;
       top: 100%;
       left: 0;
       right: 0;
@@ -150,6 +152,7 @@ section {
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
+   
 
 }
 img{
@@ -162,8 +165,9 @@ img{
   max-width: 100rem;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  
+  justify-content: center;
+  gap: 1.5rem;
+ 
 }
 
 .home .content h3 {
@@ -215,7 +219,12 @@ img{
   }
 
   .home .content h3 {
-      font-size: 5rem;
+      font-size: 3rem;
+  }
+  img{
+    height: 150px;
+    border-radius: 50px;
+   
   }
 
   .home .content span {
@@ -240,71 +249,14 @@ img{
   color: #b27f5a;
 }
 
-.about .row {
-  display: flex;
-  align-items: center;
-  gap: 2rem;
-  flex-wrap: wrap;
-  padding: 2rem 0;
-  padding-bottom: 3rem;
-}
-
-.about .row .video_container {
-  flex: 1 1 40rem;
-  /* how a flex item will grow or shrink to fit the space available in its flex container. */
-  position: relative;
-}
-
-.about .row .video_container video {
-  width: 150;
-  height: 50%;
-  border: 1.5rem solid #f4e6de;
-  border-radius: 0.5rem;
-  box-shadow: 0 0.5rem 1rem rgba(113, 37, 2, 0.1);
-  object-fit: cover;
-  border-radius: 50px;
-
-}
-
-.about .row .video_container h3 {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  font-size: 3rem;
-  background-color: #f4e6de;
-  width: 100%;
-  padding: 1rem 2rem;
-  text-align: center;
-  mix-blend-mode: screen;
-
-}
-
-.about .row .content {
-  flex: 1 1 40rem;
-}
-
-.about .row .content h3 {
-  font-size: 3rem;
-  color: #3d1d03;
-}
-
-.about .row .content p {
-  font-size: 1.5rem;
-  color: #642d05;
-  padding: 0.5rem 0;
-  padding-top: 1rem;
-  line-height: 1.5;
-}
 
 /* make responsive */
 @media (max-width: 450px) {
   .heading {
       font-size: 3rem;
-
   }
-}
 
-/* about section end */
+}
 
 
 /* icons section start */
